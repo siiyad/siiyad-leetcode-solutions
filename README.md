@@ -33,3 +33,15 @@ npm run solve -- easy 0001-two-sum "Two Sum"
 ```
 
 Arguments: `<easy|medium|hard> <slug> "<Title>"`
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/siiyad/siiyad-leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/siiyad/siiyad-leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
+<!---LeetCode Topics End-->
